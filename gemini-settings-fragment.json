@@ -1,0 +1,1 @@
+{"mcpServers":{"shared-memory":{"command":"uv","args":["run","--with-requirements","${SHARED_MEMORY_DIR}/requirements.txt","python","${SHARED_MEMORY_DIR}/server.py"]}}}

@@ -1,0 +1,5 @@
+{
+  "name": "neuron",
+  "version": "0.1.0",
+  "description": "Save selected notes and recall them from a private GitHub repository."
+}
